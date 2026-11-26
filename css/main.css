@@ -168,6 +168,9 @@ header nav {
 .get-in-touch .info-cards .info-card:not(:nth-child(2)) .text a:hover{
   color: #e6b800;
 }
+.get-in-touch .info-cards .info-card:nth-child(2) .text a:hover{
+  cursor: default;
+}
 /* contact section */
 .contact {
   padding: 2.5rem 1.5rem;
